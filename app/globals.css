@@ -172,15 +172,6 @@ button { color: inherit; font: inherit; }
 .location-dash { margin-left: .1rem; }
 .desktop-nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem clamp(2rem, 5vw, 5.8rem); margin: 0; align-self: center; }
 .nav-column { display: grid; gap: 1.15rem; }
-.all-pages-wrap { position: relative; }
-.all-pages-trigger { width: max-content; border: 0; padding: 0; background: transparent; cursor: pointer; }
-.all-pages-menu { position: absolute; top: calc(100% + .9rem); right: -1.25rem; z-index: 50; width: 13rem; padding: .9rem; border: 1px solid rgba(26, 26, 26, .24); background: rgba(245, 245, 245, .97); box-shadow: 0 .8rem 2rem rgba(26, 26, 26, .12); }
-.all-pages-menu p { margin: 0 0 .65rem; color: var(--muted); font: .62rem var(--font-geist-mono), monospace; text-transform: uppercase; }
-.all-pages-menu a { display: grid; grid-template-columns: 1.5rem 1fr auto; gap: .5rem; align-items: center; padding: .45rem .3rem; font-size: .78rem; }
-.all-pages-menu a:hover, .all-pages-menu a:focus-visible { background: var(--accent); color: var(--ink); }
-.all-pages-menu a span { color: var(--accent); font: .6rem var(--font-geist-mono), monospace; }
-.all-pages-menu a:hover span, .all-pages-menu a:focus-visible span { color: var(--ink); }
-.all-pages-menu a b { font-weight: 400; }
 .nav-link { display: inline-flex; gap: .15rem; font-size: 1rem; font-weight: 500; text-transform: none; }
 .nav-link span { color: var(--muted); font-family: Arial, Helvetica, sans-serif; font-size: .9rem; }
 .nav-link b { margin-left: .2rem; font-size: 1rem; font-weight: 400; }

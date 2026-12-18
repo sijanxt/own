@@ -15,7 +15,6 @@ function getKathmanduTime() {
 export default function Navbar() {
   const [currentTime, setCurrentTime] = useState("--:-- --");
   const [menuOpen, setMenuOpen] = useState(false);
-  const [allPagesOpen, setAllPagesOpen] = useState(false);
 
   useEffect(() => {
     const updateTime = () => setCurrentTime(getKathmanduTime());
@@ -36,10 +35,6 @@ export default function Navbar() {
         <div className="nav-column">{links.slice(2, 4).map(([number, label, href]) => <a key={number} className="nav-link" href={href}><span>[{number}]</span>{label}</a>)}</div>
         <div className="nav-column">
           <a className="nav-link" href="#work"><span>[05]</span>Blogs</a>
-          <div className="all-pages-wrap" onMouseEnter={() => setAllPagesOpen(true)} onMouseLeave={() => setAllPagesOpen(false)}>
-            <button className="nav-link all-pages-trigger" type="button" aria-expanded={allPagesOpen} aria-controls="all-pages-menu" onClick={() => setAllPagesOpen(!allPagesOpen)}><span>[06]</span>All pages <b aria-hidden="true">⌄</b></button>
-            {allPagesOpen && <div id="all-pages-menu" className="all-pages-menu"><p>View all pages</p>{pageLinks.map(([number, label, href]) => <a key={number} href={href} onClick={() => setAllPagesOpen(false)}><span>{number}</span>{label}<b aria-hidden="true">↗</b></a>)}</div>}
-          </div>
         </div>
         </nav>
         <a className="header-cta" href="#contact"><span className="header-cta-arrow">→</span><span>Contact us</span></a>
